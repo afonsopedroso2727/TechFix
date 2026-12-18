@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechFix | Reparação e venda de eletrónica</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <a href="#inicio" class="logo">TechFix</a>
+    <button id="botao-menu" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu">
+      <a href="#servicos">Serviços</a>
+      <a href="#produtos">Produtos</a>
+      <a href="#sobre">Sobre nós</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio">
+      <h1>Avariou? Nós reparamos.</h1>
+      <p>Reparação e venda de equipamentos eletrónicos.</p>
+      <a href="#contacto" class="botao">Pedir orçamento</a>
+    </section>
+
+    <section id="servicos">
+      <h2>Serviços de reparação</h2>
+      <div class="grelha">
+        <article><h3>Telemóveis</h3><p>Ecrãs, baterias e portas de carregamento.</p></article>
+        <article><h3>Computadores</h3><p>Limpeza, formatação e troca de componentes.</p></article>
+        <article><h3>Consolas</h3><p>Comandos, sobreaquecimento e leitores de discos.</p></article>
+      </div>
+    </section>
+
+    <section id="produtos">
+      <h2>Produtos à venda</h2>
+      <!-- Os produtos são criados no script.js -->
+      <div id="lista-produtos" class="grelha"></div>
+    </section>
+
+    <section id="sobre">
+      <h2>Sobre nós</h2>
+      <p>Escrevam aqui a história da loja, a morada e o horário.</p>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <form id="formulario">
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" name="nome" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="mensagem">Mensagem</label>
+        <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+
+        <button type="submit" class="botao">Enviar mensagem</button>
+        <p id="resposta" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>TechFix, 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

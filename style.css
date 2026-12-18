@@ -1,0 +1,80 @@
+/* Mudem as cores aqui e o site todo muda */
+:root {
+  --fundo: #ffffff;
+  --texto: #17212b;
+  --principal: #0b5fa5;
+  --suave: #edf3f8;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: var(--fundo);
+  color: var(--texto);
+  line-height: 1.6;
+}
+
+/* Cabeçalho */
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 5%;
+  border-bottom: 1px solid var(--suave);
+}
+
+.logo { font-size: 1.4rem; font-weight: bold; color: var(--principal); text-decoration: none; }
+
+nav a { margin-left: 1.5rem; color: var(--texto); text-decoration: none; }
+nav a:hover { color: var(--principal); }
+
+#botao-menu { display: none; padding: .4rem .8rem; }
+
+/* Secções */
+section { padding: 3rem 5%; }
+
+h1 { font-size: 2.5rem; line-height: 1.2; }
+h2 { margin-bottom: 1.5rem; }
+
+#inicio { background: var(--suave); padding-top: 5rem; padding-bottom: 5rem; }
+
+.botao {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: .7rem 1.4rem;
+  background: var(--principal);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.grelha {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+article { border: 1px solid #d5dee6; border-radius: 8px; padding: 1.5rem; }
+
+/* Formulário */
+form { display: flex; flex-direction: column; gap: .4rem; max-width: 500px; }
+input, textarea { padding: .6rem; border: 1px solid #aab8c4; border-radius: 6px; font: inherit; }
+form .botao { align-self: flex-start; }
+
+footer { text-align: center; padding: 1.5rem; background: var(--texto); color: #fff; }
+
+/* Telemóvel */
+@media (max-width: 600px) {
+  #botao-menu { display: block; }
+  nav { display: none; width: 100%; }
+  nav.aberto { display: flex; flex-direction: column; }
+  nav a { margin: .5rem 0 0; }
+  h1 { font-size: 2rem; }
+}
